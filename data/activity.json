@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:53:30.547Z",
+  "updatedAt": "2026-12-10T18:23:14.234Z",
   "github": {
     "username": "nishant-giri-j",
     "publicRepos": 17,
@@ -15,16 +15,6 @@
         "type": "PUSH",
         "description": "Pushed 0 commits to hyperswitch",
         "createdAt": "2026-11-10T09:31:09Z"
-      },
-      {
-        "type": "PULLREQUEST",
-        "description": "opened pull request in juspay/hyperswitch",
-        "createdAt": "2026-11-10T10:07:12Z"
-      },
-      {
-        "type": "FORK",
-        "description": "Forked juspay/hyperswitch",
-        "createdAt": "2026-11-10T09:22:06Z"
       }
     ],
     "repositories": [
