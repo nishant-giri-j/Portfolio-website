@@ -1,22 +1,11 @@
 {
-  "updatedAt": "2026-12-10T18:23:14.234Z",
+  "updatedAt": "2026-12-11T19:43:18.018Z",
   "github": {
     "username": "nishant-giri-j",
     "publicRepos": 17,
     "followers": 1,
     "updatedAt": "2026-11-09T16:27:49Z",
-    "recentEvents": [
-      {
-        "type": "PUSH",
-        "description": "Pushed 0 commits to hyperswitch",
-        "createdAt": "2026-11-10T10:06:18Z"
-      },
-      {
-        "type": "PUSH",
-        "description": "Pushed 0 commits to hyperswitch",
-        "createdAt": "2026-11-10T09:31:09Z"
-      }
-    ],
+    "recentEvents": [],
     "repositories": [
       {
         "name": "Portfolio-website",
